@@ -1,0 +1,13 @@
+NE RIEN FAIRE DE CE FICHIER POUR L'INSTANT.
+
+Il n'est là que comme pense-bête. GitHub crée lui-même le fichier CNAME
+quand vous saisissez le domaine dans Settings -> Pages -> Custom domain.
+
+Domaine à saisir le jour où vous voudrez remplacer le site actuel :
+
+    www.agora-conseil.com
+
+Tant que ce champ reste vide, le site s'affiche sur l'adresse de test
+en .github.io et agora-conseil.com continue de fonctionner normalement.
+
+La marche à suivre complète est dans le README, étapes 4 à 6.
